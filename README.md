@@ -19,9 +19,8 @@ You can click the Preview link to take a look at your changes.
 ## 🛠️ Projects
 Here are some of the projects I've worked on:
 - **[FricaXChange](#)** - A money Exchange web appliction for small businesses and clients around africa and beyond (https://cosmo-remit-app.vercel.app).
-- **[FrankStudios](#)** - An artistic portfolio for a Nigerian hyperealistic artist (https://frankstudio.art).
-- **[Robofriends](#)** - A simple site diplaying a list of robots (https://supremeguru.github.io/robofriends/).
-- **[Ebecomms](#)** - A Startup site for a truck business in lagos,onitsha and enugu (https://supremeguru.github.io/Ebecomms/).
+- **[FrankStudios](#)** - An artistic portfolio for a Nigerian hyperealistic artist (https://frankbudike-nine.vercel.app/).
+- **[DEEO RAMOC](#)** - An Ecommerce fashion outlet showcasing stunning clothes to buy(https://ecommerce-codes-fashion.vercel.app/)
 
 ## 📂 Folder Structure (Typical Project)
 ```
@@ -46,11 +45,10 @@ project-name/
 - Maintain proper version control using Git.
 
 ## 🤝 Connect with Me
-<!---
-- Portfolio: [yourwebsite.com hopefully supremeguru.com](#) 
-- LinkedIn: [linkedin.com/in/supremeguru](#) --->
+- Portfolio: [https://supremeguru.github.io/frontend_portfolio/](#)
+- LinkedIn: [linkedin.com/in/emmanuel-emmanuel-4a5635351](#) 
 - GitHub: [github.com/SupremeGuru](#)
 - Twitter: [x.com/@supremeguru01](#)
-- Telegram: [t.me/supremeguru1](#)
+- Telegram: [t.me/BernardEmmanuel1](#)
 
 Feel free to reach out for collaboration, freelance work, or just to chat about web development! 🚀
